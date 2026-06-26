@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+
+<header th:fragment="header" class="bg-dark text-white text-center py-4">
+    <h1>Gimnasio Fitness</h1>
+    <p class="mb-0">Entrena fuerte, vive mejor</p>
+</header>
+
+<nav th:fragment="navbar" class="navbar navbar-expand-lg navbar-dark bg-primary">
+    <div class="container">
+        <a class="navbar-brand" th:href="@{/}">Inicio</a>
+
+        <div class="navbar-nav">
+            <a class="nav-link" th:href="@{/categoria/listado}">Categorías</a>
+            <a class="nav-link" th:href="@{/servicio/listado}">Servicios</a>
+            <a class="nav-link" th:href="@{/reserva/listado}">Reservas</a>
+            <a class="nav-link" th:href="@{/contacto}">Contacto</a>
+        </div>
+    </div>
+</nav>
+
+<footer th:fragment="footer" class="bg-dark text-white text-center py-3 mt-5">
+    <p class="mb-0">© 2026 Gimnasio Fitness - Caso Práctico 1</p>
+</footer>
+
+</body>
+</html>
